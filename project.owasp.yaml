@@ -1,0 +1,25 @@
+audience:
+  - breaker
+  - builder
+leaders:
+  - name: Jeremy Bonghwan Choi
+    email: bonghwan.choi@owasp.org
+    github: jeremychoi
+level: 2
+license:
+  - MIT
+name: OWASP Vulnerable Container Hub
+pitch: A very brief, one-line description of your project
+repositories:
+  - name: www-project-vulnerable-container-hub
+    url: https://github.com/OWASP/www-project-vulnerable-container-hub
+    description: OWASP Foundation Web Repository
+  - name: vulnerable-container-hub
+    url: https://github.com/OWASP/vulnerable-container-hub
+    description: VULCONHUB provides access to files to build your own hands-on vulnerable container image to learn and practice security
+tags:
+  - appsec
+  - education
+  - custom-tag-1
+type: documentation
+website: https://owasp.org/www-project-vulnerable-container-hub
